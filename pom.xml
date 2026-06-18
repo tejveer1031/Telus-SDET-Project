@@ -17,7 +17,7 @@
         <cucumber.version>7.16.0</cucumber.version>
         <allure.version>2.24.0</allure.version>
         <testng.version>7.8.0</testng.version>
-        <webdrivermanager.version>5.9.0</webdrivermanager.version>
+        <webdrivermanager.version>6.1.0</webdrivermanager.version>
         <maven.surefire.version>3.2.3</maven.surefire.version>
         <aspectj.version>1.9.22</aspectj.version>
     </properties>
